@@ -22,7 +22,7 @@ TTD Mobile CarrierBundle Beta 1.0.0/
 ├── README.md                       ← this file
 ├── build-ipcc.ps1                  ← validates the plists and builds the .ipcc
 ├── .gitignore                      ← keeps built .ipcc files out of git
-├── android/                        ← Android version (carrier config, APNs, carrier ID)
+├── android/                        ← Android version (carrier config, APNs, carrier ID, overlays)
 └── Payload/
     └── TTDMobile_at.bundle/
         ├── Info.plist              ← bundle identity (ID, name, version, min. iOS)
@@ -204,6 +204,6 @@ the bundle is accepted. Tell Apple: **232-03, SPN "TTD Mobile"** (add GID1 if Ma
 ## Changelog
 
 - **1.0.0 beta (Android)** – Added the Android version in `android/`: CarrierConfig XML, APN entries
-  and a proposed carrier ID entry.
+  a proposed carrier ID entry, a 5G UC icon overlay, AT-Alert overlay and Austrian emergency numbers.
 - **1.0.0 beta** – Moved files into `Payload/TTDMobile_at.bundle/`, added `StatusBarImages`, account link,
   help bookmark, `MinimumOSVersion`, build script and this README; removed all comments from `carrier.plist` (open items and key notes are in this README).
