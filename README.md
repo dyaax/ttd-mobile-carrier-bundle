@@ -1,5 +1,7 @@
 # TTD Mobile – iOS Carrier Bundle (Beta 1.0.0)
 
+> **Android version:** see [android/README.md](android/README.md).
+
 Carrier bundle for **TTD Mobile**, an Austrian MVNO on **Magenta Telekom AT** (PLMN **232-03**).
 TTD Mobile SIMs are told apart from Magenta's own SIMs by the Service Provider Name (SPN) **"TTD Mobile"**.
 
@@ -9,6 +11,7 @@ TTD Mobile SIMs are told apart from Magenta's own SIMs by the Service Provider N
 
 > **Unofficial draft.** This repository is not made, signed or distributed by Apple or Magenta Telekom.
 > The `com.apple.` bundle ID only follows Apple's naming pattern for carrier bundles.
+> The Android files are not made or distributed by Google or the Android Open Source Project either.
 
 ---
 
@@ -19,6 +22,7 @@ TTD Mobile CarrierBundle Beta 1.0.0/
 ├── README.md                       ← this file
 ├── build-ipcc.ps1                  ← validates the plists and builds the .ipcc
 ├── .gitignore                      ← keeps built .ipcc files out of git
+├── android/                        ← Android version (carrier config, APNs, carrier ID)
 └── Payload/
     └── TTDMobile_at.bundle/
         ├── Info.plist              ← bundle identity (ID, name, version, min. iOS)
@@ -199,5 +203,7 @@ the bundle is accepted. Tell Apple: **232-03, SPN "TTD Mobile"** (add GID1 if Ma
 
 ## Changelog
 
+- **1.0.0 beta (Android)** – Added the Android version in `android/`: CarrierConfig XML, APN entries
+  and a proposed carrier ID entry.
 - **1.0.0 beta** – Moved files into `Payload/TTDMobile_at.bundle/`, added `StatusBarImages`, account link,
   help bookmark, `MinimumOSVersion`, build script and this README; removed all comments from `carrier.plist` (open items and key notes are in this README).
