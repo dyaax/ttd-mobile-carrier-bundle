@@ -1,0 +1,8 @@
+# Built packages (unsigned) - build them with build-ipcc.ps1
+*.ipcc
+*.ipcc.zip
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
